@@ -1,0 +1,22 @@
+# Kalender & Kalender-Abos
+## wo liegt der Unterschied zwischen den einzelnen Mitgliedern zugeordneten Kalendern und Kalender-Abos?
+Das Kalender-System ist vergleichbar zu dem von Outlook. Jede Person hat einen Kalender. Zusätzlich hat jeder Raum, der verwaltet wird, einen Kalender, den mehrere Benutzer abonnieren können. Standardmäßig spielen die Kalender der einzelnen Personen eine untergeordnete Rolle für Sie. Wichtiger ist, welche Abonnements ein Benutzer hat. Auf den Verein übertragen: 
+- Jedes Team hat einen Team-Kalender. Jedes Teammitglied kann diesen Kalender einsehen (= abonnieren).
+- Das Abonnieren eines Team-Kalenders funktioniert automatisch, sobald man dem Team zugeteilt wurde.
+- Zusätzlich hat jede Person, einen eigenen Kalender. Auch diesen Kalender könnte theoretisch jemand anderes abonnieren (dies passiert aber nicht automatisch).
+
+## Ich habe nun vor für jede Übungsgruppe ein Team zu bilden und diesem Team dann auch einen Kalender
+(-Abo) zuzuordnen.  Z.B. Team Rosdorf, Kalender Rosdorf. Wie gehe ich vor?
+Wenn Sie ein neues Team erstellen, dann wird automatisch ein Team-Kalender miterstellt, der mit diesem Team verbunden ist. Die Kalender-Abos (=Verbindung zwischen einem Benutzer und dem Kalender) werden automatisch erstellt, wenn Sie jemandem als Spieler diesem Team zuweisen. Nur wenn jemand nicht Spieler des Teams ist und dennoch den Kalender sehen soll, erzeugen Sie manuell ein Kalender-Abo. 
+
+## Gibt es nun  eine Listfunktion, in der ich sehen kann, welches Mitglied welchem Team zugeordnet ist bzw. welchem Kalender - (Abo)
+Eine Übersicht, welche Personen einen Kalender abonnieren, erhalten Sie wie folgt (verdeutlicht durch beigefügten Screenshot):
+-	Navigation zum Team-Modul
+-	Öffnen eines konkreten Teams
+-	Öffnen des Reiters „Kalender“
+-	Doppelklick auf den eingetragenen Kalender
+-	Im Fenster, das sich neu öffnet, auf den Reiter „Kalender-Abos“ navigieren.
+
+
+
+

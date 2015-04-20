@@ -25,3 +25,7 @@ Eine Übersicht, welche Personen einen Kalender abonnieren, erhalten Sie wie fol
 ## Wann sollte ich Informationen löschen und wann reicht ein Austrittsdatum?
 ## Was muss ich bzgl. Datenschutz beachten, wenn ich Mitgliederinformationen nicht löschen möchte?
 
+# Beitragseinzug/ Zahlungslauf
+## Was bewirken die Optionen, die ich beim Anlegen eines Zahlungslauf konfigurieren kann? In welcher Reihenfolge werden sie beachtet?
+- Entscheidungsdiagramm aufzeichnen.
+- Was ist das technische Kriterium, das beispielsweise hinter "Altschulden" liegt?

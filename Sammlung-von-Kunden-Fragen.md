@@ -18,5 +18,10 @@ Eine Übersicht, welche Personen einen Kalender abonnieren, erhalten Sie wie fol
 -	Im Fenster, das sich neu öffnet, auf den Reiter „Kalender-Abos“ navigieren.
 
 
-
+# Löschen & Wiederherstellen
+## Kann ich Einträge aus goalio entfernen?
+## Teams, die ich bereits angelegt hatte, wurden entfernt. Wie kann dies passieren?
+## Woran sehe ich, was alles mitgelöscht wird?
+## Wann sollte ich Informationen löschen und wann reicht ein Austrittsdatum?
+## Was muss ich bzgl. Datenschutz beachten, wenn ich Mitgliederinformationen nicht löschen möchte?
 

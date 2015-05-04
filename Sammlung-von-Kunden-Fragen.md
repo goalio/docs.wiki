@@ -25,7 +25,18 @@ Eine Übersicht, welche Personen einen Kalender abonnieren, erhalten Sie wie fol
 ## Wann sollte ich Informationen löschen und wann reicht ein Austrittsdatum?
 ## Was muss ich bzgl. Datenschutz beachten, wenn ich Mitgliederinformationen nicht löschen möchte?
 
-# Beitragseinzug/ Zahlungslauf
-## Was bewirken die Optionen, die ich beim Anlegen eines Zahlungslauf konfigurieren kann? In welcher Reihenfolge werden sie beachtet?
+# Mitglieder anlegen u.ä.
+## wie lege ich folgenden Praxisfall an?
+ - Mitglied seit 01.10.2014 (Tobias Nowottnick)
+- will ab 1.10.14 vierteljährlich zahlen (15 Euro)
+- bisher habe ich nichts eingezogen und wurde auch noch nichts gezahlt, weder f. 2014
+noch in 2015
+
+# Beiträge und ähnliches
+## Wie kann der Saldo in der Mitgliederliste auf 0€ gesetzt werden? Warum passt er sich nicht an?
+- Caching des derived fields, das jede Stunde aktualisiert wird. Dadurch kann der Saldo verzögert aktualisiert werden.
+
+## Beitragseinzug/ Zahlungslauf
+### Was bewirken die Optionen, die ich beim Anlegen eines Zahlungslauf konfigurieren kann? In welcher Reihenfolge werden sie beachtet?
 - Entscheidungsdiagramm aufzeichnen.
 - Was ist das technische Kriterium, das beispielsweise hinter "Altschulden" liegt?

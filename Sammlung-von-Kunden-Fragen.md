@@ -40,3 +40,6 @@ noch in 2015
 ### Was bewirken die Optionen, die ich beim Anlegen eines Zahlungslauf konfigurieren kann? In welcher Reihenfolge werden sie beachtet?
 - Entscheidungsdiagramm aufzeichnen.
 - Was ist das technische Kriterium, das beispielsweise hinter "Altschulden" liegt?
+
+## Einnahmen-Diagramm
+ Einen Aspekt sollten Sie in jedem Fall auch regeln und dem Nutzer erklären können: Was passiert mit den Bankgebühren (Rücklastgebühren) und den beim Mahnlauf gebuchten „Bearbeitungsgebühren“. Werden diese ebenfalls anteilig auf die Beitragsarten bzw. auf jede Abteilung aufgeteilt? Dieses wäre nur konsequent.

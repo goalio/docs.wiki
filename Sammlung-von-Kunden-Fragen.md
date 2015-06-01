@@ -36,6 +36,8 @@ noch in 2015
 ## Wie kann der Saldo in der Mitgliederliste auf 0€ gesetzt werden? Warum passt er sich nicht an?
 - Caching des derived fields, das jede Stunde aktualisiert wird. Dadurch kann der Saldo verzögert aktualisiert werden.
 
+## Ein Mitglied das bisher auf jährliche Zahlweise stand und jetzt auf monatlich umgestellt werden soll. Es wurde bereits im Beitragskonto abgerechnet. -> Wie führe ich die Korrektur durch, damit es jetzt nur für ein halbes Jahr abgerechnet wird?
+
 ## Beitragseinzug/ Zahlungslauf
 ### Was bewirken die Optionen, die ich beim Anlegen eines Zahlungslauf konfigurieren kann? In welcher Reihenfolge werden sie beachtet?
 - Entscheidungsdiagramm aufzeichnen.

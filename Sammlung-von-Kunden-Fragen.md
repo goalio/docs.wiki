@@ -43,5 +43,8 @@ noch in 2015
 - Entscheidungsdiagramm aufzeichnen.
 - Was ist das technische Kriterium, das beispielsweise hinter "Altschulden" liegt?
 
+- Frage von Nicole Welcer am 14.07.2015, weshalb im Zahlungslauf ohne Altschulden nicht alle grau markierten Beitragskonto-Einträge abgerechnet werden:
+die Antwort ist, dass die anderen beiden Einträge keine „MemberFee“ sondern Disbursement und Dunning sind. Wenn Altschulden nicht mit abgerechnet werden, dann werden nur offene „Beiträge“ also AccountingMemberFee Einträge geladen. Und die Bankgebühr ist als solche angelegt, die anderen beiden nicht.
+
 ## Einnahmen-Diagramm
  Einen Aspekt sollten Sie in jedem Fall auch regeln und dem Nutzer erklären können: Was passiert mit den Bankgebühren (Rücklastgebühren) und den beim Mahnlauf gebuchten „Bearbeitungsgebühren“. Werden diese ebenfalls anteilig auf die Beitragsarten bzw. auf jede Abteilung aufgeteilt? Dieses wäre nur konsequent.

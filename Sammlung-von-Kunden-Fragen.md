@@ -45,6 +45,11 @@ noch in 2015
 
 - Frage von Nicole Welcer am 14.07.2015, weshalb im Zahlungslauf ohne Altschulden nicht alle grau markierten Beitragskonto-Einträge abgerechnet werden:
 die Antwort ist, dass die anderen beiden Einträge keine „MemberFee“ sondern Disbursement und Dunning sind. Wenn Altschulden nicht mit abgerechnet werden, dann werden nur offene „Beiträge“ also AccountingMemberFee Einträge geladen. Und die Bankgebühr ist als solche angelegt, die anderen beiden nicht.
+die unterschiedliche Abrechnung der Mitglieder ist darauf zurückzuführen, dass Anfang des Jahres die Lastschrift-Rückbuchungen über manuelle Einträge erzeugt wurden und noch nicht über den Mechanismus, der über die Status-Änderung getriggert wird. Bei Lisa-M. Roch war der Eintrag vom 28.02.2015. Über diese Sache hatten wir vor einigen Wochen bereits ausführlich gesprochen.
+Im Effekt wurde die (im Screenshot markierte) Beitragsbuchung (8,00€) nicht dem vergangenen Zahlungslauf zugeordnet, sondern als nicht-abgerechnete Forderung markiert.
+Die anderen beiden Einträge (Lastschriftrückgabe: 24€ und Mahngebühr 3€) werden vom Zahlungslauf nur dann abgerechnet, wenn „Altschulden mitabrechnen“  angehakt ist. Wenn dieser Haken nicht gesetzt ist, werden nur die entsprechenden „Mitgliedsbeitrags-Buchungen“ (d.h. die Objektart inkl. folgender vier Status-Vergaben) abgerechnet:
+Die drei anderen Objektarten (Einzahlung, Auszahlung und Mahnung) werden nur abgerechnet wenn „Altschulden“ mitabgerechnet werden.
+
 
 ## Einnahmen-Diagramm
  Einen Aspekt sollten Sie in jedem Fall auch regeln und dem Nutzer erklären können: Was passiert mit den Bankgebühren (Rücklastgebühren) und den beim Mahnlauf gebuchten „Bearbeitungsgebühren“. Werden diese ebenfalls anteilig auf die Beitragsarten bzw. auf jede Abteilung aufgeteilt? Dieses wäre nur konsequent.

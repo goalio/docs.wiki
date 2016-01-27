@@ -14,7 +14,28 @@ Die sichtbare Oberfläche des Handbuches gliedert sich in zwei Bereiche:
 Die Dokumentation befindet sich auf der rechten Bildschirmhälfte und bildet alle zur Verfügung stehenden Inhalte ab, die wie oben erwähnt, in der Markup-Sprache reStructuredText formuliert werden. 
 
 ### 2.1.1 Überschriften
-Überschriften sorgen dafür, dass Textblöcke struktiert werden können. Gleichzeitig sorgen Überschriften verschiedener Ebenen 
+Überschriften sorgen dafür, dass Textblöcke struktiert werden können. Gleichzeitig sorgen die Überschriften unterschiedlicher Ebenen für die spätere Darstellung der Navigationsstruktur auf der linken Seite der Bildschirmhälfte. Überschriften lassen sich wie folgt markieren:
+
+    ============
+    Part title..
+    ============
+    
+    ***************
+    Chapter title..
+    ***************
+    
+    Section title..
+    ===============
+
+    Subsection title..
+    ------------------
+
+    Subsubsection title..
+    ^^^^^^^^^^^^^^^^^^^^^
+
+### 2.1.2 Aufzählungen
+
+FÜLLTEXT
 
 ### 2.2 Navigation
 Die Navigation findet sich auf der linken Bildschirmhälfte und lässt sich, je nach Einstellung, dynamisch auf- und zuklappen. Über Inhalt und Erscheinung der Navigation bestimmen die Index-Dateien (index.rst). Eine Index-Datei stellt immer die Haupt-/Startseite dar und wird über Befehle innerhalb der index-Datei mit anderen Unterseiten verknüpft. Stell dir einen Baum vor. Der Stamm bildet dabei die Index-Datei. Die Äste und Zweige bilden in dieser Veranschaulichung die Unter-Ebenen 1 und 2. Der Befehl um Seiten miteinander zu verknüpfen lautet: 
